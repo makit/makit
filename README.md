@@ -23,9 +23,10 @@ I'm Makit. CTO at Chemist4U by day; outside that I hack on AWS, serverless, AI a
 | Area | Stack |
 |---|---|
 | **Cloud & Infra** | AWS (Lambda, EventBridge, Bedrock, DynamoDB, CloudFront), CDK |
-| **Languages** | TypeScript, Python, C# / .NET, Go |
-| **Web** | SvelteKit, Node.js, React |
-| **AI & Agents** | Amazon Bedrock, Strands Agents, tool-using agents, RAG |
+| **Languages** | TypeScript, Python, Rust, Go |
+| **Web** | SvelteKit, Next.js, Node.js, React |
+| **AI & Agents** | Hermes, Orca, OpenRouter, Amazon Bedrock, Strands Agents |
+| **Homelab** | Linux, Docker, self-hosted services, always-on tinkering |
 
 ---
 
