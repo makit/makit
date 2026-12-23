@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" width="840" height="220" role="img" aria-label="makit: I build things to see what happens.">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#262626"/>
+    </pattern>
+  </defs>
+
+  <rect width="840" height="220" rx="12" fill="#121212" stroke="#262626" stroke-width="1"/>
+  <rect x="540" y="1" width="299" height="218" rx="11" fill="url(#grid)" opacity="0.75"/>
+
+  <!-- Subtle right-hand code/log accent -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#71717a">
+    <text x="580" y="64" fill="#f59e0b">$ whoami</text>
+    <text x="580" y="86" fill="#d4d4d8">makit (CTO @ Chemist4U)</text>
+    <text x="580" y="118" fill="#f59e0b">$ focus</text>
+    <text x="580" y="140" fill="#a1a1aa">aws · serverless · ai agents</text>
+    <text x="580" y="160" fill="#a1a1aa">typescript · python · c#</text>
+    <text x="580" y="186" fill="#38bdf8">https://makit.net</text>
+  </g>
+
+  <!-- Kicker -->
+  <text x="44" y="54" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="2.2" fill="#f59e0b">// MAKIT · BUILD LOG</text>
+
+  <!-- Headline line 1 -->
+  <text x="44" y="102" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="36" font-weight="800" letter-spacing="-0.6" fill="#f4f4f5">I build things</text>
+
+  <!-- Amber highlighter marker stroke behind line 2 -->
+  <path d="M 36 116 Q 260 112 496 115 L 500 166 Q 265 170 34 165 Z" fill="#f59e0b" transform="rotate(-0.5 267 141)"/>
+  <text x="46" y="150" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="36" font-weight="800" letter-spacing="-0.6" fill="#121212">to see what happens.</text>
+
+  <!-- Footer tagline -->
+  <text x="44" y="196" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#a1a1aa">What worked, what broke, and what it cost.</text>
+</svg>
