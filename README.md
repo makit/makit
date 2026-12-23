@@ -30,4 +30,4 @@ I'm Makit. CTO at Chemist4U by day; outside that I hack on AWS, serverless, AI a
 
 ---
 
-[makit.net](https://makit.net) · [RSS](https://makit.net/blog/index.xml) · [LinkedIn](https://www.linkedin.com/in/martyn-kilbryde) · [Dev.to](https://dev.to/makit)
+[makit.net](https://makit.net) · [RSS](https://makit.net/blog/index.xml) · [LinkedIn](https://www.linkedin.com/in/martyn-k/) · [Dev.to](https://dev.to/makit)
