@@ -11,11 +11,11 @@ I'm Makit. CTO at Chemist4U by day; outside that I hack on AWS, serverless, AI a
 ### Latest from [makit.net](https://makit.net/blog/)
 
 <!-- POSTS:START -->
+- `Dec 2026` · [Using an AI agent on boring legacy AWS ops without breaking production](https://makit.net/blog/using-an-ai-agent-on-boring-legacy-ops/)
 - `Oct 2026` · [Running an always-on AI agent on EC2 for $34 a month](https://makit.net/blog/running-an-always-on-agent-on-ec2/)
 - `Sep 2026` · [Give the agent a way to find product context](https://makit.net/blog/give-the-agent-a-way-to-find-product-context/)
 - `Oct 2025` · [Running a Strands Agent on Lambda to Tag Product Reviews](https://makit.net/blog/running-a-tiny-strands-agent-on-lambda/)
 - `Sep 2025` · [Migrating from a Monolith to EDA on AWS](https://makit.net/blog/migrating-from-a-monolith-to-eda/)
-- `Jul 2024` · [Serverless Security - Cognito Misconfigurations](https://makit.net/blog/serverless-security-cognito-misconfigurations/)
 <!-- POSTS:END -->
 
 ### Usually working with
